@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+pymongo
+pymupdf
+scikit-learn
+transformers
+torch
+python-multipart
